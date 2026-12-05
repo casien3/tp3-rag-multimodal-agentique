@@ -137,3 +137,14 @@ Les tests utilisent un embedder factice et un LLM scripté : ils ne nécessitent
 ## Étudiant
 
 Mohamed Alami Hassani
+
+
+## Démonstration
+
+[Ouvrir le notebook de démonstration](./notebooks/rag_multimodal_agentique.ipynb)
+
+1. Extraire le contenu du PDF fourni. L’extraction vérifiée a produit **14 fichiers de texte et 3 images**.
+2. Effectuer une recherche avec une question sur l’attention, puis une recherche à partir d’une image. Comparer les résultats et les pages sources.
+3. Poser une question à l’agent LangGraph et repérer l’appel de l’outil de recherche, les extraits retournés et les références citées dans la réponse.
+
+Les **17 tests automatisés** ont réussi avec des modèles de test. La démonstration avec les modèles réels utilise CLIP et Ollama.
